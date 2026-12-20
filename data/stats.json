@@ -1,8 +1,7 @@
 {
-  "fetched_at": "2026-12-19",
+  "fetched_at": "2026-12-20",
   "contributions": 7517,
   "weeks": [
-    38,
     36,
     39,
     52,
@@ -54,10 +53,11 @@
     346,
     171,
     68,
-    42
+    42,
+    0
   ],
   "streak": 0,
-  "ohmypi_stars": 41438,
+  "ohmypi_stars": 41522,
   "shiplog_stars": 7,
   "shiplog_releases": 5
 }
